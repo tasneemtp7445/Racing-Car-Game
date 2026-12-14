@@ -1,0 +1,11 @@
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', sans-serif; }
+body { background: #0f172a; color: #f8fafc; display: flex; flex-direction: column; align-items: center; justify-content: center; height: 100vh; }
+.hud { display: flex; gap: 2rem; background: #1e293b; padding: 0.75rem 1.75rem; border-radius: 10px; margin-bottom: 1rem; font-weight: 700; border: 1px solid #334155; }
+.road { position: relative; width: 320px; height: 520px; background: #1e293b; border-left: 6px solid #f97316; border-right: 6px solid #f97316; overflow: hidden; border-radius: 8px; }
+.road::before { content: ""; position: absolute; left: 50%; top: 0; bottom: 0; width: 4px; background: repeating-linear-gradient(to bottom, #94a3b8 0 24px, transparent 24px 48px); transform: translateX(-50%); }
+.car { position: absolute; width: 48px; height: 70px; font-size: 2.3rem; display: grid; place-items: center; transition: left 0.1s ease-out; }
+.player { bottom: 24px; }
+.overlay { position: absolute; inset: 0; background: rgba(15, 23, 42, 0.9); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1rem; }
+.hidden { display: none; }
+button { background: #f97316; color: #fff; border: none; padding: 0.7rem 1.4rem; border-radius: 8px; font-weight: 700; cursor: pointer; }
+.hint { margin-top: 0.9rem; color: #94a3b8; font-size: 0.9rem; }

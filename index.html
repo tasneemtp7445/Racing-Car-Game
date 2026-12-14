@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Turbo Apex | Racing Car Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="hud">
+    <div>SCORE: <span id="score">0</span></div>
+    <div>SPEED: <span id="speed">120</span> km/h</div>
+    <div>BEST: <span id="best">0</span></div>
+  </div>
+  <div id="road" class="road">
+    <div id="playerCar" class="car player">🏎️</div>
+    <div id="gameOver" class="overlay hidden">
+      <h2>CRASHED!</h2>
+      <p>Final Score: <span id="finalScore">0</span></p>
+      <button id="restartBtn">Race Again</button>
+    </div>
+  </div>
+  <p class="hint">Use <strong>← / →</strong> or <strong>A / D</strong> to steer</p>
+  <script src="script.js"></script>
+</body>
+</html>
